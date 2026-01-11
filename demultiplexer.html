@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Demultiplexer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Demultiplexer</h1>
+    <p>Rangkaian Distribusi Data</p>
+</header>
+
+<nav class="navbar">
+    <ul>
+        <li><a href="index.html">Overview</a></li>
+        <li><a href="multiplexer.html">Multiplexer</a></li>
+        <li><a href="demultiplexer.html" class="active">Demultiplexer</a></li>
+        <li><a href="perbandingan.html">Perbandingan</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+    </ul>
+</nav>
+
+<main class="container section">
+
+    <section class="section">
+        <h2>Pengertian Demultiplexer</h2>
+        <p>
+            Demultiplexer (DEMUX) adalah rangkaian logika digital yang berfungsi untuk
+            mendistribusikan satu sinyal input ke salah satu dari beberapa output
+            berdasarkan nilai sinyal selektor.
+        </p>
+        <p>
+            Demultiplexer merupakan kebalikan dari multiplexer dan termasuk dalam
+            rangkaian logika kombinasi, di mana kondisi output hanya bergantung
+            pada input dan sinyal selektor saat itu.
+        </p>
+    </section>
+
+    <section class="section">
+        <h2>Prinsip Kerja Demultiplexer</h2>
+        <p>
+            Prinsip kerja demultiplexer ditentukan oleh sinyal selektor.
+            Kombinasi nilai selektor akan menentukan output mana yang aktif,
+            sementara output lainnya berada pada kondisi tidak aktif.
+        </p>
+        <ul>
+            <li>Satu input data diterima oleh demultiplexer</li>
+            <li>Sinyal selektor menentukan jalur output</li>
+            <li>Hanya satu output yang menerima data pada satu waktu</li>
+        </ul>
+
+        <div class="diagram-box">
+            Pada DEMUX 1:4, digunakan 2 jalur selektor untuk memilih
+            salah satu dari 4 output yang tersedia.
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Contoh Demultiplexer 1:4</h2>
+        <p>
+            Demultiplexer 1:4 memiliki satu input data, dua sinyal selektor,
+            dan empat output. Output yang aktif akan mengikuti nilai input
+            sesuai dengan kombinasi sinyal selektor.
+        </p>
+
+        <table class="table-data">
+            <thead>
+                <tr>
+                    <th>S1</th>
+                    <th>S0</th>
+                    <th>Output Aktif</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>0</td>
+                    <td>0</td>
+                    <td>Y0</td>
+                </tr>
+                <tr>
+                    <td>0</td>
+                    <td>1</td>
+                    <td>Y1</td>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>Y2</td>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>1</td>
+                    <td>Y3</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section class="section">
+        <h2>Keuntungan Penggunaan Demultiplexer</h2>
+        <ul>
+            <li>Menyederhanakan proses distribusi data</li>
+            <li>Mengurangi kebutuhan rangkaian tambahan</li>
+            <li>Banyak digunakan pada sistem decoding dan kontrol output</li>
+            <li>Efisien dalam sistem komunikasi digital</li>
+        </ul>
+    </section>
+
+</main>
+
+
+<footer class="footer">
+    &copy; Abdillah Gesta Fahrezi - 202431110
+</footer>
+
+</body>
+</html>

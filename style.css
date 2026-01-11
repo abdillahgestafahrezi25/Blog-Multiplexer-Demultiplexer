@@ -1,0 +1,218 @@
+/* =========================
+   GLOBAL RESET
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =========================
+   BODY
+========================= */
+body {
+    font-family: 'Inter', Arial, sans-serif;
+    background-color: #fcfcfc;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* =========================
+   HEADER
+========================= */
+header {
+    background: linear-gradient(90deg, #0c3c78, #1565c0);
+    padding: 40px 20px;
+    text-align: center;
+    color: #ffffff;
+}
+
+header h1 {
+    font-size: 2.6rem;
+    margin-bottom: 8px;
+    font-weight: 700;
+}
+
+header p {
+    font-size: 1.05rem;
+    opacity: 0.9;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.navbar {
+    background-color: #0b3a6f;
+}
+
+.navbar ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12px 0;
+}
+
+.navbar li {
+    list-style: none;
+}
+
+.navbar a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    margin: 0 18px;
+    padding: 6px 2px;
+    transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+    color: #f2c14e;
+}
+
+.navbar a.active {
+    color: #f2c14e;
+    border-bottom: 2px solid #f2c14e;
+}
+
+/* =========================
+   MAIN CONTENT
+========================= */
+.content,
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 20px;
+    background-color: #ffffff;
+}
+
+/* =========================
+   SECTION
+========================= */
+.section {
+    margin-bottom: 40px;
+}
+
+.section h2 {
+    font-size: 1.9rem;
+    color: #0c3c78;
+    margin-bottom: 12px;
+}
+
+.section h3 {
+    font-size: 1.3rem;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    color: #0a558c;
+}
+
+.section p {
+    margin-bottom: 10px;
+}
+
+/* =========================
+   LIST
+========================= */
+.section ul {
+    margin-left: 20px;
+    margin-top: 8px;
+}
+
+.section ul li {
+    margin-bottom: 6px;
+}
+
+/* =========================
+   TABLE
+========================= */
+.table-data,
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.table-data th,
+.table-data td,
+table th,
+table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+.table-data thead th,
+table th {
+    background-color: #e3f2fd;
+    color: #0a558c;
+    font-weight: 600;
+}
+
+/* =========================
+   DIAGRAM / INFO BOX
+========================= */
+.diagram-box {
+    background-color: #e8eaf6;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #c5cae9;
+    margin-top: 16px;
+    color: #424874;
+}
+
+/* =========================
+   FAQ
+========================= */
+.faq-item {
+    margin-top: 16px;
+}
+
+.faq-question {
+    font-weight: 600;
+    cursor: pointer;
+    padding: 12px;
+    background-color: #f1f5fb;
+    border-left: 4px solid #1565c0;
+    margin-bottom: 4px;
+}
+
+.faq-answer {
+    display: none;
+    padding: 12px 14px;
+    background-color: #fafafa;
+    border-left: 4px solid #90a4ae;
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer,
+.footer {
+    background-color: #0d47a1;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+    }
+
+    .navbar a {
+        margin: 8px 12px;
+    }
+
+    .content,
+    .container {
+        padding: 20px 15px;
+    }
+}
+

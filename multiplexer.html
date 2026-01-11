@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Multiplexer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Multiplexer</h1>
+    <p>Rangkaian Pemilih Data</p>
+</header>
+
+<nav class="navbar">
+    <ul>
+        <li><a href="index.html">Overview</a></li>
+        <li><a href="multiplexer.html" class="active">Multiplexer</a></li>
+        <li><a href="demultiplexer.html">Demultiplexer</a></li>
+        <li><a href="perbandingan.html">Perbandingan</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+    </ul>
+</nav>
+
+<main class="container section">
+
+    <section class="section">
+        <h2>Pengertian Multiplexer</h2>
+        <p>
+            Multiplexer (MUX) adalah rangkaian logika kombinasi yang berfungsi untuk
+            memilih satu sinyal input dari beberapa input yang tersedia dan
+            meneruskannya ke satu jalur output berdasarkan sinyal selektor.
+        </p>
+        <p>
+            Dengan menggunakan multiplexer, jumlah jalur data yang dibutuhkan
+            dalam suatu sistem digital dapat dikurangi sehingga sistem menjadi
+            lebih efisien dan terstruktur.
+        </p>
+    </section>
+
+    <section class="section">
+        <h2>Prinsip Kerja Multiplexer</h2>
+        <p>
+            Prinsip kerja multiplexer didasarkan pada sinyal selektor (select line).
+            Kombinasi nilai pada selektor akan menentukan input mana yang diteruskan
+            ke output.
+        </p>
+        <ul>
+            <li>Jika selektor bernilai tertentu, hanya satu input yang aktif</li>
+            <li>Input lain akan diabaikan</li>
+            <li>Output mengikuti nilai input yang terpilih</li>
+        </ul>
+
+        <div class="diagram-box">
+            Sebagai contoh, pada MUX 4:1 digunakan 2 jalur selektor
+            untuk memilih salah satu dari 4 input.
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Tabel Kebenaran Multiplexer 4:1</h2>
+        <p>
+            Tabel kebenaran berikut menunjukkan hubungan antara sinyal selektor
+            dan output yang dihasilkan pada multiplexer 4:1.
+        </p>
+
+        <table class="table-data">
+            <thead>
+                <tr>
+                    <th>S1</th>
+                    <th>S0</th>
+                    <th>Output</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>0</td>
+                    <td>0</td>
+                    <td>I0</td>
+                </tr>
+                <tr>
+                    <td>0</td>
+                    <td>1</td>
+                    <td>I1</td>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>I2</td>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>1</td>
+                    <td>I3</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section class="section">
+        <h2>Keuntungan Penggunaan Multiplexer</h2>
+        <ul>
+            <li>Mengurangi jumlah jalur komunikasi</li>
+            <li>Meningkatkan efisiensi sistem digital</li>
+            <li>Menyederhanakan desain rangkaian</li>
+            <li>Banyak digunakan pada komputer dan mikrokontroler</li>
+        </ul>
+    </section>
+
+</main>
+
+
+<footer class="footer">
+    &copy; Abdillah Gesta Fahrezi - 202431110
+</footer>
+
+</body>
+</html>
